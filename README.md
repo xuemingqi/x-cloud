@@ -1,3 +1,5 @@
+
+
 # x-cloud
 
 <p>
@@ -60,7 +62,7 @@ x-cloud 是基于 Spring Boot 4、Spring Cloud Alibaba 的微服务工程模板�
 微服务治理：
 
 1. Nacos Config / Discovery
-2. Sentinel 1.8.6
+2. Sentinel 1.8.8
 3. Sentinel Dashboard
 4. Sentinel Nacos 规则数据源
 5. Seata
